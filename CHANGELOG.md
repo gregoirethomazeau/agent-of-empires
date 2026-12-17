@@ -4,6 +4,52 @@ All notable changes to Agent of Empires will be documented in this file.
 
 The format follows [Conventional Commits](https://www.conventionalcommits.org/).
 
+## [1.30.0](https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.30.0) - 2026-12-17
+
+
+### Bug Fixes
+
+- **serve:** Keep AoE up when restart hits a held or invalid lock in [#7079](https://github.com/agent-of-empires/agent-of-empires/pull/7079) by [@njbrake](https://github.com/njbrake) ([`2e18019`](https://github.com/agent-of-empires/agent-of-empires/commit/2e180192642b929c6befb14e0cdafe99e6d900a6))
+- **web:** Load the swatch of a theme whose name holds a newline in [#7117](https://github.com/agent-of-empires/agent-of-empires/pull/7117) by [@klubrake](https://github.com/klubrake) ([`635e770`](https://github.com/agent-of-empires/agent-of-empires/commit/635e77023a5f3844f730cbbc90bb365641ac0b28))
+- **status:** Keep Claude running during background or long work in [#7089](https://github.com/agent-of-empires/agent-of-empires/pull/7089) by [@njbrake](https://github.com/njbrake) ([`147b81e`](https://github.com/agent-of-empires/agent-of-empires/commit/147b81e705f6c66f93bcb81ae14b2944c3043039))
+- **process:** Close a tool whose helper outlives it in [#7134](https://github.com/agent-of-empires/agent-of-empires/pull/7134) by [@njbrake](https://github.com/njbrake) ([`dca642b`](https://github.com/agent-of-empires/agent-of-empires/commit/dca642b00ca022c29530ca4e346f5425e34416d3))
+- Report deferred sandbox migrations in [#6090](https://github.com/agent-of-empires/agent-of-empires/pull/6090) by [@iyuzhang](https://github.com/iyuzhang) ([`14af062`](https://github.com/agent-of-empires/agent-of-empires/commit/14af06212451ec66ca4eac01f875092315129888))
+- **acp:** Keep the conversation when switching to structured view in [#7090](https://github.com/agent-of-empires/agent-of-empires/pull/7090) by [@njbrake](https://github.com/njbrake) ([`adeb616`](https://github.com/agent-of-empires/agent-of-empires/commit/adeb616ff95de68f0ae711d225ef27a460b7a722))
+- **web:** Don't ask for a token when a 401 is cut off mid-read in [#7140](https://github.com/agent-of-empires/agent-of-empires/pull/7140) by [@njbrake](https://github.com/njbrake) ([`096bf5e`](https://github.com/agent-of-empires/agent-of-empires/commit/096bf5e8f7129986a961efa17e58a6dcff1b4a59))
+- **web:** Remove a v1.28.0 draft only if the Compose sheet opened with it in [#7153](https://github.com/agent-of-empires/agent-of-empires/pull/7153) by [@klubrake](https://github.com/klubrake) ([`e84ef00`](https://github.com/agent-of-empires/agent-of-empires/commit/e84ef00d6be5328d08366584b5b96ba46e41f324))
+- **tui:** Open live send after a request error in [#6535](https://github.com/agent-of-empires/agent-of-empires/pull/6535) by [@a81x](https://github.com/a81x) ([`3aa02c0`](https://github.com/agent-of-empires/agent-of-empires/commit/3aa02c0d4ebbf28269eca38ccba60f2b04f1b812))
+- **containers:** Reap orphaned processes in sandboxes in [#7135](https://github.com/agent-of-empires/agent-of-empires/pull/7135) by [@njbrake](https://github.com/njbrake) ([`2718a9b`](https://github.com/agent-of-empires/agent-of-empires/commit/2718a9bb3247b8bfd44943a7c0f1f98ddaca8c07))
+- **status:** Accept a status hook only from the pane's own agent in [#7082](https://github.com/agent-of-empires/agent-of-empires/pull/7082) by [@njbrake](https://github.com/njbrake) ([`8498b75`](https://github.com/agent-of-empires/agent-of-empires/commit/8498b751c73aa08507ae994b2be6f5a44188bcfa))
+- **status:** Read Claude's setup screens as waiting, not as its prompt in [#7156](https://github.com/agent-of-empires/agent-of-empires/pull/7156) by [@njbrake](https://github.com/njbrake) ([`4fac38a`](https://github.com/agent-of-empires/agent-of-empires/commit/4fac38afa434d5c5eb50b2b21fa5b18337acb4c8))
+- **web:** One Profile Create or rename at a time, saying why it failed in [#7118](https://github.com/agent-of-empires/agent-of-empires/pull/7118) by [@klubrake](https://github.com/klubrake) ([`dc4e6d1`](https://github.com/agent-of-empires/agent-of-empires/commit/dc4e6d1d9e6fc5af19b33ea5cac8c76822effbb6))
+- Keep phone notifications in order, on the right devices and as muted in [#7245](https://github.com/agent-of-empires/agent-of-empires/pull/7245) by [@njbrake](https://github.com/njbrake) ([`30d2191`](https://github.com/agent-of-empires/agent-of-empires/commit/30d2191db4fba56eaf394601446fc24f05d5bf1b))
+- **web:** Small fixes for plugin pages, their tabs and Home panes in [#7246](https://github.com/agent-of-empires/agent-of-empires/pull/7246) by [@njbrake](https://github.com/njbrake) ([`94c5341`](https://github.com/agent-of-empires/agent-of-empires/commit/94c534111fe91ccfcaddf22490f7639e261af175))
+
+
+### Features
+
+- **web:** Open a plugin page's split view with the session it opens in [#7046](https://github.com/agent-of-empires/agent-of-empires/pull/7046) by [@njbrake](https://github.com/njbrake) ([`ba0670b`](https://github.com/agent-of-empires/agent-of-empires/commit/ba0670b266a2333c12f9a82844530c2c6e48cc3d))
+- **plugin-api:** Let a pane turn be recorded as transcript in [#6812](https://github.com/agent-of-empires/agent-of-empires/pull/6812) by [@athal7](https://github.com/athal7) ([`3aae3b9`](https://github.com/agent-of-empires/agent-of-empires/commit/3aae3b9949650c604ab04c417d44049deddf57d5))
+- **aoe-agent:** Add an Edit tool, turn history, and Skill access in [#6938](https://github.com/agent-of-empires/agent-of-empires/pull/6938) by [@athal7](https://github.com/athal7) ([`47ba6aa`](https://github.com/agent-of-empires/agent-of-empires/commit/47ba6aa7d7282730c529580aa007e9a8a5488a4e))
+- **plugin:** Let a plugin page play embedded video and audio in [#7123](https://github.com/agent-of-empires/agent-of-empires/pull/7123) by [@njbrake](https://github.com/njbrake) ([`9ba77d3`](https://github.com/agent-of-empires/agent-of-empires/commit/9ba77d3af6eeccb90fc096bc8c8df7d4e1ab3ea3))
+- **plugin:** Let a home pane's title link to a page in [#7124](https://github.com/agent-of-empires/agent-of-empires/pull/7124) by [@njbrake](https://github.com/njbrake) ([`f3e3065`](https://github.com/agent-of-empires/agent-of-empires/commit/f3e3065ecfea249dd12b7c37ab76c0a6487de697))
+- **plugin-api:** Let a plugin say its one-shot flag takes the prompt in [#7072](https://github.com/agent-of-empires/agent-of-empires/pull/7072) by [@njbrake](https://github.com/njbrake) ([`9f35ab2`](https://github.com/agent-of-empires/agent-of-empires/commit/9f35ab23568deeb682dece5984e905291582b968))
+- **web:** Let a plugin page put tabs in the header and a count on its row in [#7122](https://github.com/agent-of-empires/agent-of-empires/pull/7122) by [@njbrake](https://github.com/njbrake) ([`e4ec74b`](https://github.com/agent-of-empires/agent-of-empires/commit/e4ec74bf55c0883c6bde299d8d03971ef2b03442))
+- **web:** Switch the terminal debug overlay on from settings in [#6837](https://github.com/agent-of-empires/agent-of-empires/pull/6837) by [@njbrake](https://github.com/njbrake) ([`98f1fa4`](https://github.com/agent-of-empires/agent-of-empires/commit/98f1fa400765c4fa708aa36dd41baa502970d9f8))
+- **plugins:** Let a plugin page ask its worker for data in [#7154](https://github.com/agent-of-empires/agent-of-empires/pull/7154) by [@njbrake](https://github.com/njbrake) ([`b38a56f`](https://github.com/agent-of-empires/agent-of-empires/commit/b38a56ffb89c8502a6293f18d176dc430c2dbfa2))
+- **acp:** Declare the MCP title separator on the agent profile in [#7075](https://github.com/agent-of-empires/agent-of-empires/pull/7075) by [@cwrau](https://github.com/cwrau) ([`2148ee6`](https://github.com/agent-of-empires/agent-of-empires/commit/2148ee6c1a7dd5272a566f4f7482ee2133f6906f))
+- **plugin-api:** Hide a plugin page while its setting is off in [#7047](https://github.com/agent-of-empires/agent-of-empires/pull/7047) by [@njbrake](https://github.com/njbrake) ([`d0923a4`](https://github.com/agent-of-empires/agent-of-empires/commit/d0923a48bcc844ed08e8086f922abcbf616224a8))
+- **plugin:** Let a plugin notification reach the user's phone in [#7157](https://github.com/agent-of-empires/agent-of-empires/pull/7157) by [@njbrake](https://github.com/njbrake) ([`ea54e47`](https://github.com/agent-of-empires/agent-of-empires/commit/ea54e478a6fedd62e30a40761bbcebe6a034194a))
+- **plugin:** Let a plugin page show a video full screen in [#7185](https://github.com/agent-of-empires/agent-of-empires/pull/7185) by [@njbrake](https://github.com/njbrake) ([`888359a`](https://github.com/agent-of-empires/agent-of-empires/commit/888359aaae147e4c854522c506aae6be849542e7))
+
+
+### Performance
+
+- **acp:** Stop history pages scanning back through long message runs in [#7096](https://github.com/agent-of-empires/agent-of-empires/pull/7096) by [@JoaoAnt42](https://github.com/JoaoAnt42) ([`ad2c074`](https://github.com/agent-of-empires/agent-of-empires/commit/ad2c074071c2f85c446c9049e3a387c9e479b09d))
+
+
+**Full Changelog**: https://github.com/agent-of-empires/agent-of-empires/compare/v1.29.0...v1.30.0
+
 ## [1.29.0](https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.29.0) - 2026-12-16
 
 
